@@ -1,0 +1,15 @@
+<h2>User Management</h2>
+
+<input [(ngModel)]="user.name" placeholder="Name">
+<input [(ngModel)]="user.email" placeholder="Email">
+<input [(ngModel)]="user.role" placeholder="Role">
+<button (click)="save()">Save</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let u of users">
+    {{u.name}} - {{u.email}} - {{u.role}}
+    <button (click)="delete(u.id)">Delete</button>
+  </li>
+</ul>
